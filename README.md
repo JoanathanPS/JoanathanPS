@@ -2,52 +2,59 @@
 
 <a href="https://joanathan.in"><img src="cards/hero.svg" width="100%" alt="Joanathan Packia Singh, full-stack developer and AI engineer" /></a>
 
-<a href="https://joanathan.in">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/joanathanps/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hello@joanathan.in">Email</a> &nbsp;·&nbsp; <a href="https://joanathanps.github.io/JoanathanPS/JoanathanResume.pdf">Resume</a>
+<a href="https://joanathan.in">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/joanathanps/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hello@joanathan.in">Email</a> &nbsp;·&nbsp; <a href="https://www.joanathan.in/resume.pdf">Resume</a>
 
 </div>
 
-I'm interning at **Zoho** on Site24x7, and studying CS (AI) at SIMATS the rest of the time.
+I'm a Software Development Intern at **Zoho**, working on Site24x7, and a third-year CS (AI) student at SIMATS in Chennai.
 
-Most of what's here started as a side project or a hackathon weekend: study tools that read your notes, a prescription checker, an invasive species tracker built on satellite data, a couple of games. I like the part where an AI feature has to work inside a real product, with a database behind it and a user in front of it.
+At Zoho I built Quote24x7, an email sales assistant that leaves the pricing to a deterministic engine, and version 2 of the Site24x7 PostgreSQL plugin. I'm now building s247cli, a Go command line tool for Site24x7.
 
-Right now I'm learning modern C++ and how SaaS backends hold up at scale.
+My main side project is LoreBook, a study workspace that answers from your own slides, notes and lectures and cites the page or timestamp it used. I enjoy frontend work the most.
 
 ## Projects
 
 <div align="center">
 
-<a href="https://lorebook.joanathan.in/"><img src="cards/lorebook.svg" width="100%" alt="LoreBook. An AI study workspace. Upload chapters, lectures or photos of notes and get answers cited to the page." /></a>
-<a href="https://lorebook.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/LoreBook">View LoreBook on GitHub</a>
+<a href="https://lorebook.joanathan.in/"><img src="cards/lorebook.svg" width="100%" alt="LoreBook. AI study workspace. Cited answers, flashcards and quizzes from your own material." /></a>
+<a href="https://lorebook.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/lorebook">View LoreBook on GitHub</a>
 <br /><br />
 
-<a href="https://clindex.joanathan.in/"><img src="cards/clindex.svg" width="100%" alt="ClinDex. Checks prescriptions against the patient and flags risky drug interactions." /></a>
-<a href="https://clindex.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/Clindex">View ClinDex on GitHub</a>
+<a href="https://clindex.joanathan.in/"><img src="cards/clindex.svg" width="100%" alt="ClinDex. AI prescription review that checks drugs against the patient." /></a>
+<a href="https://clindex.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/clindex">View ClinDex on GitHub</a>
 <br /><br />
 
-<a href="https://alienbuster.joanathan.in/"><img src="cards/alienbuster.svg" width="100%" alt="AlienBuster. Early warning for invasive species, from people's photos and Sentinel-2 satellite data." /></a>
-<a href="https://alienbuster.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/alienbuster">View AlienBuster on GitHub</a>
-<br /><br />
-
-<a href="https://battleroyale.joanathan.in/"><img src="cards/battleroyale.svg" width="100%" alt="Battle Royale. A Java and LibGDX battle royale with bots, loot and a shrinking safe zone." /></a>
+<a href="https://battleroyale.joanathan.in/"><img src="cards/battleroyale.svg" width="100%" alt="Battle Royale. A Java and LibGDX battle royale with bots, loot and a shrinking zone." /></a>
 <a href="https://battleroyale.joanathan.in/">Play in the browser</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/BattleRoyale">View Battle Royale on GitHub</a>
 <br /><br />
 
-<a href="https://farmzy.joanathan.in/"><img src="cards/farmzy.svg" width="100%" alt="Farmzy. Joins small crop orders into one bulk order so buyers come to the farm." /></a>
-<a href="https://farmzy.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/Farmzy">View Farmzy on GitHub</a>
+<a href="https://quotes.joanathan.in/"><img src="cards/quote24x7.svg" width="100%" alt="Quote24x7. Email sales assistant that replies to Site24x7 enquiries with a priced quote." /></a>
+<a href="https://quotes.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/Quote24x7">View Quote24x7 on GitHub</a>
+<br /><br />
+
+<a href="https://github.com/JoanathanPS/postgres-cluster-plugin"><img src="cards/postgres-cluster-plugin.svg" width="100%" alt="PostgreSQL plugin. Version 2 of the Site24x7 PostgreSQL plugin, with cluster monitoring." /></a>
+<a href="https://github.com/JoanathanPS/postgres-cluster-plugin">View PostgreSQL plugin on GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/site24x7/plugins/pull/467">Pull request</a>
 <br /><br />
 
 <a href="https://fundmeup.joanathan.in/"><img src="cards/fundmeup.svg" width="100%" alt="FundMeUp. Scholarships held in on-chain escrow and released one milestone at a time." /></a>
 <a href="https://fundmeup.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/FundMeUp">View FundMeUp on GitHub</a>
 <br /><br />
 
+<a href="https://farmzy.joanathan.in/"><img src="cards/farmzy.svg" width="100%" alt="Farmzy. Smart agriculture platform with live soil analytics." /></a>
+<a href="https://farmzy.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/Farmzy">View Farmzy on GitHub</a>
+<br /><br />
+
+<a href="https://alienbuster.joanathan.in/"><img src="cards/alienbuster.svg" width="100%" alt="Alien Buster. Invasive species early warning from photos and Sentinel-2 satellite analysis." /></a>
+<a href="https://alienbuster.joanathan.in/">Visit website</a> &nbsp;·&nbsp; <a href="https://github.com/JoanathanPS/alienbuster">View Alien Buster on GitHub</a>
+<br /><br />
+
+<a href="https://github.com/JoanathanPS/ApexDrift"><img src="cards/apexdrift.svg" width="100%" alt="ApexDrift. An arcade street racer in C++ on a custom OpenGL engine." /></a>
+<a href="https://github.com/JoanathanPS/ApexDrift">View ApexDrift on GitHub</a>
+<br /><br />
+
 </div>
 
-### More projects
-
-- [**workpool**](https://github.com/JoanathanPS/swindle): turns old laptops and lab PCs into one private, OpenAI-compatible AI backend. Go
-- [**Meterme**](https://github.com/JoanathanPS/Meterme): describe your LLM workload in plain English and see where the API bill can shrink. TypeScript
-- [**BanditForge**](https://github.com/JoanathanPS/banditforge): watch multi-armed bandit algorithms compete in a live ad simulator. TypeScript
-- [**Quote24x7**](https://github.com/JoanathanPS/Quote24x7): live at [quotes.joanathan.in](https://quotes.joanathan.in). TypeScript
+**Also building:** [workpool](https://github.com/JoanathanPS/swindle), which turns old laptops and lab PCs into one private, OpenAI-compatible AI backend.
 
 ## Hackathons
 
@@ -55,18 +62,17 @@ Right now I'm learning modern C++ and how SaaS backends hold up at scale.
 |---|---|---|
 | 2025 | **Winner**, Next Gen Product Buildathon (SQ1 Security & AI Geeks) | Farmzy |
 | 2025 | **Top 5**, Hackforge Hackathon (DDGDVC) | Farmzy |
-| 2026 | Built in 24 hours at NXTGEN'26, International Software Innovation Hackathon (SRMIST, Logitech) | AlienBuster |
+| 2026 | Built in 24 hours at NXTGEN'26, International Software Innovation Hackathon (SRMIST, Logitech) | Alien Buster |
 
 ## Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts&perline=6" alt="Languages" /><br />
-<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind,html,css&perline=6" alt="Web" /><br />
-<img src="https://skillicons.dev/icons?i=opencv,sklearn,postgres,mysql,mongodb,supabase&perline=6" alt="AI and data" /><br />
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,vercel&perline=6" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,go,c,cpp,solidity&perline=8" alt="Python, TypeScript, JavaScript, Java, Go, C, C++, Solidity" /><br />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css,nodejs,fastapi&perline=8" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS, Node.js, FastAPI" /><br />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,opencv,sklearn,docker,linux&perline=8" alt="PostgreSQL, MySQL, MongoDB, Supabase, OpenCV, Scikit-learn, Docker, Linux" />
 
-<sub>Plus Generative AI, RAG, embeddings, NumPy, Pandas and REST APIs</sub>
+<sub>Plus RAG, embeddings, pgvector, Hono, NumPy, Pandas and GitHub Actions</sub>
 
 </div>
 

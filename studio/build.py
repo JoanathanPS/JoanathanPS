@@ -143,24 +143,39 @@ def battleroyale():
 
 def farmzy():
     css = """
-.o{offset-rotate:0deg;animation:o 6s ease-in infinite both}@keyframes o{0%,10%{offset-distance:0%;opacity:1}48%{offset-distance:100%;opacity:1}50%,96%{offset-distance:100%;opacity:0}100%{offset-distance:0%;opacity:0}}
-.bk{transform-origin:318px 150px;animation:bk 6s ease-out infinite}@keyframes bk{0%,46%{transform:scale(.9)}54%{transform:scale(1.08)}60%,94%{transform:none}100%{transform:scale(.9)}}
-.t0{opacity:0;animation:t0 6s steps(1) infinite}@keyframes t0{0%{opacity:1}50%{opacity:0}96%{opacity:1}}
-.t1{animation:t1 6s steps(1) infinite}@keyframes t1{0%{opacity:0}50%{opacity:1}96%{opacity:0}}
+.w{animation:w 3s ease-out infinite both}@keyframes w{0%{opacity:0;transform:scale(.3)}30%{opacity:.9}100%{opacity:0;transform:scale(1)}}
+.w{transform-origin:112px 226px}
+.up{stroke-dasharray:5 9;animation:up 1s linear infinite}@keyframes up{to{stroke-dashoffset:-14}}
+.ln{stroke-dasharray:330;animation:ln 7s ease-in-out infinite}@keyframes ln{0%{stroke-dashoffset:330}55%,94%{stroke-dashoffset:0}100%{stroke-dashoffset:330}}
+.lf{transform-origin:112px 150px;animation:lf 4s ease-in-out infinite alternate}@keyframes lf{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.dt{animation:dt 1.4s ease-in-out infinite}@keyframes dt{50%{opacity:.25}}
 """
-    rows = [("Hostel", "12 kg", 62, 0), ("Hotel", "8 kg", 150, 0.25), ("Shop", "5 kg", 238, 0.5)]
-    b = ""
-    for n, kg, y, dl in rows:
-        path = f"M92 {y}C190 {y} 196 150 268 150"
-        b += f'<path d="{path}" fill="none" stroke="#c9a66b" stroke-width="12" opacity=".45" stroke-linecap="round"/><path d="{path}" fill="none" stroke="#f4ecd0" stroke-width="1.5" stroke-dasharray="7 8" opacity=".7"/>'
-    for n, kg, y, dl in rows:
-        path = f"M92 {y}C190 {y} 196 150 268 150"
-        b += f"<g class=\"o\" style=\"offset-path:path('{path}');animation-delay:{dl}s\"><circle r=\"11\" fill=\"#ffb62e\"/><path d=\"M0-10q3-9 10-8q-1 8-10 8\" fill=\"#8fd14f\"/></g>"
-        b += f'<rect x="24" y="{y-26}" width="88" height="52" rx="12" fill="#f4ecd0"/><text class="s" x="68" y="{y-1}" font-size="20" fill="#143d22" text-anchor="middle">{n}</text><text class="t" x="68" y="{y+16}" font-size="12" fill="#4b6b45" text-anchor="middle">{kg}</text>'
-    return css, b + """
-<g class="bk"><path d="M262 116L318 76L374 116V206H262z" fill="#b8402a"/><path d="M252 122L318 74L384 122" fill="none" stroke="#f4ecd0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><rect x="276" y="132" width="84" height="74" rx="4" fill="#f4ecd0"/></g>
-<g class="t0"><text class="s" x="318" y="165" font-size="22" fill="#143d22" text-anchor="middle">3 small</text><text class="t" x="318" y="186" font-size="13" fill="#4b6b45" text-anchor="middle">orders</text></g>
-<g class="t1"><text class="s" x="318" y="169" font-size="32" fill="#143d22" text-anchor="middle">25 kg</text><text class="t" x="318" y="190" font-size="13" fill="#4b6b45" text-anchor="middle">one order</text></g>"""
+    return css, """
+<path d="M20 178Q66 166 112 176T214 174V276Q116 286 20 276z" fill="#5b3a22"/><path d="M20 178Q66 166 112 176T214 174V190Q160 184 112 192T20 194z" fill="#7a5130"/>
+<g fill="#8f6a47"><circle cx="48" cy="222" r="4"/><circle cx="74" cy="254" r="5"/><circle cx="170" cy="216" r="5"/><circle cx="190" cy="250" r="4"/><circle cx="148" cy="262" r="3"/></g>
+<g class="lf"><path d="M62 176V132" stroke="#8fd14f" stroke-width="5"/><path d="M62 146q-26 2-32-24q28-2 32 24zM62 134q2-26 30-28q0 26-30 28z" fill="#8fd14f"/></g>
+<g fill="none" stroke="#ffb62e" stroke-width="3"><circle class="w" cx="112" cy="226" r="46"/><circle class="w" style="animation-delay:1.5s" cx="112" cy="226" r="46"/></g>
+<rect x="106" y="150" width="12" height="82" rx="4" fill="#f4ecd0"/><path d="M106 230h12l-6 14z" fill="#f4ecd0"/><rect x="94" y="124" width="36" height="32" rx="7" fill="#ffb62e"/><circle class="dt" cx="112" cy="140" r="6" fill="#143d22"/>
+<path class="up" d="M134 138C164 134 162 104 194 104" fill="none" stroke="#ffb62e" stroke-width="3"/>
+<rect x="196" y="38" width="200" height="132" rx="14" fill="#f4ecd0"/><text class="s" x="214" y="68" font-size="22" fill="#143d22">Soil moisture</text>
+<circle class="dt" cx="350" cy="61" r="4" fill="#c8402a"/><text class="t" x="360" y="65" font-size="12" fill="#4b6b45">Live</text>
+<path d="M214 92H378M214 118H378M214 144H378" stroke="#143d22" stroke-width="1" opacity=".18"/>
+<path class="ln" d="M214 136C232 134 236 112 254 114S276 134 294 126S314 90 332 94S356 108 378 88" fill="none" stroke="#2f8f4e" stroke-width="4" stroke-linecap="round"/>"""
+
+
+def quote24x7():
+    css = """
+.em{animation:em 8s ease-in-out infinite}@keyframes em{0%{opacity:0;transform:translateX(-24px)}8%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+.ar{stroke-dasharray:130;animation:ar 8s ease-in-out infinite}@keyframes ar{0%,22%{stroke-dashoffset:130}36%,94%{stroke-dashoffset:0}100%{stroke-dashoffset:130}}
+.rp{animation:rp 8s ease-out infinite}@keyframes rp{0%,34%{opacity:0;transform:translateY(16px)}42%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+""" + "".join(f".r{i}{{animation:r{i} 8s ease-out infinite}}@keyframes r{i}{{0%,{p}%{{opacity:0}}{p+4}%,94%{{opacity:1}}100%{{opacity:0}}}}" for i, p in enumerate((44, 50, 56, 63)))
+    rows = "".join(f'<g class="r{i}"><text class="t" x="222" y="{126+i*26}" font-size="13" fill="#231a5e">{n}</text><rect x="{372-w}" y="{118+i*26}" width="{w}" height="7" rx="3.5" fill="#231a5e" opacity=".35"/></g>' for i, (n, w) in enumerate((("Servers", 52), ("Websites", 38), ("Add-ons", 44))))
+    return css, f"""
+<g class="em"><rect x="18" y="40" width="168" height="112" rx="12" fill="#231a5e"/><path d="M18 52l84 52l84-52" fill="none" stroke="#8d7ff0" stroke-width="3"/>
+<text class="s" x="34" y="138" font-size="21" fill="#fff">Need a quote</text></g>
+<path class="ar" d="M102 166C102 206 142 210 203 210" fill="none" stroke="#231a5e" stroke-width="3"/>
+<g class="rp"><rect x="204" y="48" width="188" height="214" rx="10" fill="#fff"/><text class="s" x="222" y="88" font-size="26" fill="#231a5e">Your quote</text><path d="M222 102H374" stroke="#231a5e" opacity=".2"/></g>
+{rows}<g class="r3"><path d="M222 194H374" stroke="#231a5e" opacity=".2"/><rect x="222" y="210" width="106" height="32" rx="16" fill="#ff6a3d"/><text class="t" x="275" y="231" font-size="14" fill="#231a5e" text-anchor="middle">Quote.pdf</text></g>"""
 
 
 def fundmeup():
@@ -176,16 +191,57 @@ def fundmeup():
     return css, b
 
 
+def postgres():
+    css = """
+.fl{stroke-dasharray:6 10;animation:fl .9s linear infinite}@keyframes fl{to{stroke-dashoffset:-16}}
+.l1{animation:l1 9s steps(1) infinite}@keyframes l1{0%{opacity:1}38%{opacity:0}}
+.l2{opacity:0;animation:l2 9s steps(1) infinite}@keyframes l2{0%{opacity:0}58%{opacity:1}}
+.dn{opacity:0;animation:dn 9s steps(1) infinite}@keyframes dn{0%{opacity:0}38%{opacity:1}}
+.n1{animation:n1 9s ease-out infinite}@keyframes n1{0%,37%{opacity:1}40%,97%{opacity:.4}100%{opacity:1}}
+.n2{transform-origin:112px 210px;animation:n2 9s ease-out infinite}@keyframes n2{0%,56%{transform:none}60%{transform:scale(1.14)}66%,100%{transform:none}}
+"""
+    db = lambda x, y, c: f'<path d="M{x-38} {y-26}v52a38 13 0 0 0 76 0v-52z" fill="{c}"/><ellipse cx="{x}" cy="{y-26}" rx="38" ry="13" fill="#dff6f1"/><path d="M{x-38} {y-8}a38 13 0 0 0 76 0M{x-38} {y+10}a38 13 0 0 0 76 0" fill="none" stroke="#0f2233" stroke-width="2.5"/>'
+    tag = lambda x, y, t, c: f'<rect x="{x-39}" y="{y}" width="78" height="24" rx="12" fill="{c}"/><text class="t" x="{x}" y="{y+17}" font-size="13" fill="#0f2233" text-anchor="middle">{t}</text>'
+    return css, f"""
+<g class="l1"><path class="fl" d="M184 112L128 172M236 112L292 172" fill="none" stroke="#4fd1b5" stroke-width="3"/></g>
+<g class="l2"><path class="fl" d="M156 218H262" fill="none" stroke="#4fd1b5" stroke-width="3"/></g>
+<g class="n1">{db(210, 78, "#4fd1b5")}</g><g class="n2">{db(112, 210, "#4fd1b5")}</g>{db(308, 210, "#4fd1b5")}
+<g class="l1">{tag(296, 66, "Primary", "#ffc857")}{tag(112, 262, "Replica", "#8fb3c9")}</g>
+<g class="dn">{tag(296, 66, "Down", "#ff7a6b")}</g><g class="l2">{tag(112, 262, "Primary", "#ffc857")}</g>{tag(308, 262, "Replica", "#8fb3c9")}"""
+
+
+def apexdrift():
+    css = """
+.d{transform-origin:210px 128px;animation:d 1.6s cubic-bezier(.6,0,1,.6) infinite both}@keyframes d{from{transform:scale(.02)}to{transform:scale(1.5)}}
+.car{animation:car 5s ease-in-out infinite}@keyframes car{0%,100%{transform:translateX(-34px)}50%{transform:translateX(34px)}}
+.rl{animation:rl .7s steps(1) infinite}@keyframes rl{50%{opacity:.15}}.bl{animation:bl .7s steps(1) infinite}@keyframes bl{0%{opacity:.15}50%{opacity:1}}
+.cop{animation:cop 5s ease-in-out infinite}@keyframes cop{0%,100%{transform:translateX(26px)}50%{transform:translateX(-26px)}}
+"""
+    h = (44, 70, 52, 88, 60, 38, 76, 50, 92, 58, 72, 46)
+    city = "".join(f'<rect x="{6+i*34}" y="{128-v}" width="30" height="{v}" fill="#2c1c4d"/><rect x="{13+i*34}" y="{138-v}" width="5" height="5" fill="#ffc46b"/><rect x="{23+i*34}" y="{150-v}" width="5" height="5" fill="#ffc46b"/>' for i, v in enumerate(h))
+    dash = "".join(f'<path class="d" style="animation-delay:-{i*0.4:.1f}s" d="M206 208h8l3 44h-14z" fill="#fff"/>' for i in range(4))
+    return css, f"""
+<clipPath id="r"><rect x="6" y="20" width="408" height="260" rx="14"/></clipPath><g clip-path="url(#r)"><rect y="20" width="420" height="260" fill="#46246b"/><circle cx="210" cy="112" r="62" fill="#ff7b4a"/>{city}
+<rect y="128" width="420" height="152" fill="#22153c"/><path d="M198 128H222L420 292H0z" fill="#3b3350"/><path d="M198 128L0 292M222 128L420 292" stroke="#ff7b4a" stroke-width="3"/>{dash}
+<g class="cop"><rect x="188" y="146" width="44" height="20" rx="5" fill="#f3f3f7"/><rect x="194" y="138" width="32" height="12" rx="4" fill="#15101f"/><rect class="rl" x="196" y="132" width="13" height="6" fill="#ff3b4e"/><rect class="bl" x="211" y="132" width="13" height="6" fill="#3ba0ff"/></g>
+<g class="car"><ellipse cx="210" cy="260" rx="66" ry="8" fill="#120b20"/><rect x="156" y="238" width="22" height="22" rx="5" fill="#0d0817"/><rect x="242" y="238" width="22" height="22" rx="5" fill="#0d0817"/>
+<path d="M172 212L182 188Q210 182 238 188L248 212z" fill="#120b20"/><path d="M150 216Q152 208 164 208H256Q268 208 270 216V246H150z" fill="#ffd23c"/><rect x="144" y="196" width="132" height="6" rx="3" fill="#ffd23c"/><path d="M166 200v10M254 200v10" stroke="#ffd23c" stroke-width="5"/>
+<rect x="156" y="218" width="28" height="9" rx="4" fill="#ff3b4e"/><rect x="236" y="218" width="28" height="9" rx="4" fill="#ff3b4e"/><rect x="190" y="230" width="40" height="13" rx="2" fill="#120b20"/><text class="t" x="210" y="241" font-size="10" fill="#fff" text-anchor="middle">APEX</text></g></g>"""
+
+
 # ---------------------------------------------------------------- cards
 
 # repo, title, lines, tech, call to action, bg, text, muted, button, button text, scene
 CARDS = [
-    ("LoreBook", "LoreBook", ["Upload a chapter, a lecture or a photo", "of your notes. Ask it anything. Every", "answer cites the page it came from."], "RAG, Gemini, Supabase", "Visit website", "#efe6d3", "#26323d", "#6a6353", "#8a2f36", "#fff", lorebook),
-    ("Clindex", "ClinDex", ["Checks a prescription against the patient,", "asks for what's missing, and flags drugs", "that shouldn't be taken together."], "Next.js, Python, RxNorm", "Visit website", "#1d5c9e", "#fff", "#cfe3f7", "#ffd23c", "#16324a", clindex),
-    ("alienbuster", "AlienBuster", ["Spots invasive species early by matching", "people's photos with Sentinel-2 satellite", "data. First built in 24 hours."], "Python, NDVI, computer vision", "Visit website", "#ff5fb4", "#111", "#4a0f30", "#111", "#fff", alienbuster),
-    ("BattleRoyale", "Battle Royale", ["Dozens of bots, one island, a safe zone", "that keeps shrinking. A Java game I", "extended, playable in your browser."], "Java, LibGDX, game AI", "Play it", "#0c7f86", "#fff", "#c4eeee", "#ffe066", "#123", battleroyale),
-    ("Farmzy", "Farmzy", ["Small orders from hostels, hotels and", "shops join into one bulk order, so the", "buyers come to the farm."], "Next.js, Postgres", "Visit website", "#143d22", "#f4ecd0", "#a9c79b", "#ffb62e", "#143d22", farmzy),
-    ("FundMeUp", "FundMeUp", ["Scholarships held in on-chain escrow and", "released one milestone at a time, as the", "student gets there."], "Solidity, TypeScript, Base Sepolia", "Visit website", "#f6efdf", "#111", "#665c48", "#d9a441", "#111", fundmeup),
+    ("LoreBook", "LoreBook", ["Upload a chapter, a lecture recording or a", "photo of your notes. Get cited answers,", "flashcards and quizzes."], "Next.js, Supabase, pgvector, Groq, Gemini", "Visit website", "#efe6d3", "#26323d", "#6a6353", "#8a2f36", "#fff", lorebook),
+    ("Clindex", "ClinDex", ["Checks prescriptions against kidney and", "liver function, age and conditions. Asks", "for what's missing before it flags."], "Next.js, Supabase, Groq, RxNorm, OpenFDA", "Visit website", "#1d5c9e", "#fff", "#cfe3f7", "#ffd23c", "#16324a", clindex),
+    ("BattleRoyale", "Battle Royale", ["A Java battle royale I extended with", "smarter bots, loot, a shrinking zone, a", "minimap and an online leaderboard."], "Java, LibGDX, Box2D, Supabase", "Play it", "#0c7f86", "#fff", "#c4eeee", "#ffe066", "#123", battleroyale),
+    ("Quote24x7", "Quote24x7", ["My first project as a Zoho intern. Email", "it a Site24x7 enquiry and it replies with", "itemized prices and a PDF quote."], "Next.js, Supabase, Gemini, Resend", "Visit website", "#cfc8fb", "#231a5e", "#4a4183", "#231a5e", "#fff", quote24x7),
+    ("postgres-cluster-plugin", "PostgreSQL plugin", ["Version 2 of the Site24x7 plugin. Finds", "every node in a cluster and tracks the", "primary, replication lag and failovers."], "Python, PostgreSQL, Docker", "View code", "#0f2233", "#fff", "#9fc0d2", "#4fd1b5", "#0f2233", postgres),
+    ("FundMeUp", "FundMeUp", ["Scholarships held in on-chain escrow and", "released one milestone at a time, once an", "AI reader and a verifier check the proof."], "Solidity, React, Hono, Neon, Foundry", "Visit website", "#f6efdf", "#111", "#665c48", "#d9a441", "#111", fundmeup),
+    ("Farmzy", "Farmzy", ["Soil sensors feed live analytics for", "farmers. Won the Next Gen Product", "Buildathon, top 5 at Hackforge."], "React, PostgreSQL, ThingSpeak", "Visit website", "#143d22", "#f4ecd0", "#a9c79b", "#ffb62e", "#143d22", farmzy),
+    ("alienbuster", "Alien Buster", ["Early warning for invasive species. Pairs", "people's photos with Sentinel-2 satellite", "analysis. Built in 24 hours."], "React, BioCLIP, Sentinel-2", "Visit website", "#ff5fb4", "#111", "#4a0f30", "#111", "#fff", alienbuster),
+    ("ApexDrift", "ApexDrift", ["An arcade street racer with traffic, drifts,", "nitro and police chases, on an OpenGL", "engine written from scratch."], "C++17, OpenGL 4.6, custom physics", "View code", "#1a1030", "#fff", "#b9a8dc", "#ff7b4a", "#1a1030", apexdrift),
 ]
 
 
